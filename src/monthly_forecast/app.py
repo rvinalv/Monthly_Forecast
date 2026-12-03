@@ -1,14 +1,13 @@
 
 import io
+from datetime import datetime
+from pathlib import Path
+
 import joblib
-import yaml
 import numpy as np
 import pandas as pd
 import streamlit as st
-
-from pathlib import Path
-from datetime import datetime
-
+import yaml
 from sklearn.metrics import (
     mean_absolute_error,
     mean_squared_error,
@@ -16,9 +15,8 @@ from sklearn.metrics import (
 )
 
 from monthly_forecast.data.loader import load_data
-from monthly_forecast.train import train
 from monthly_forecast.predict import predict
-
+from monthly_forecast.train import train
 
 # ==========================================================
 # PAGE CONFIGURATION

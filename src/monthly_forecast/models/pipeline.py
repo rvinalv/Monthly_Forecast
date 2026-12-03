@@ -1,6 +1,6 @@
 
-from sklearn.pipeline import Pipeline
 from sklearn.impute import SimpleImputer
+from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
 from monthly_forecast.models.factory import get_model

@@ -1,5 +1,7 @@
 import pandas as pd
+
 from monthly_forecast.models.pipeline import build_pipeline
+
 
 def train(df: pd.DataFrame, cfg: dict, model_name: str, user_params: dict | None = None):
 
@@ -29,4 +31,4 @@ def train(df: pd.DataFrame, cfg: dict, model_name: str, user_params: dict | None
         "features": feature_columns,
         "target": target,
     }
-        
+

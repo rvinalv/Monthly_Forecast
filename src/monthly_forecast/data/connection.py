@@ -1,5 +1,6 @@
-from monthly_forecast.config import ch_config
 import clickhouse_connect
+
+from monthly_forecast.config import ch_config
 
 config = ch_config()
 

@@ -1,7 +1,6 @@
 from sklearn.ensemble import RandomForestRegressor
-from xgboost import XGBRegressor
 from sklearn.svm import SVR
-
+from xgboost import XGBRegressor
 
 MODEL_REGISTRY = {
     "random_forest": RandomForestRegressor,

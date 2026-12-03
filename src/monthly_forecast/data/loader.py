@@ -1,11 +1,13 @@
-from monthly_forecast.data.connection import get_ch_client
 import pandas as pd
+
+from monthly_forecast.data.connection import get_ch_client
 from monthly_forecast.data.query import (
-    PROVINCES,
     BRAND_RAYVARZ,
     FUTURE_QUERY,
-    MAIN_QUERY
+    MAIN_QUERY,
+    PROVINCES,
 )
+
 
 def execute_query(query):
 
